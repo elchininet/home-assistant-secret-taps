@@ -1,3 +1,5 @@
+minimumReleaseAgeExclude:
+  - home-assistant-query-selector@8.0.0
 overrides:
   '@babel/core@<=7.29.0': ^7.29.1
   baseline-browser-mapping@>=2.0.0 <2.11.0: ^2.11.0

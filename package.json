@@ -56,7 +56,7 @@
     "get-promisable-result": "^2.1.1",
     "hammerjs": "^2.0.10",
     "home-assistant-javascript-templates": "9.0.1",
-    "home-assistant-query-selector": "7.0.0",
+    "home-assistant-query-selector": "8.0.0",
     "js-yaml": "^5.5.0"
   },
   "packageManager": "pnpm@12.23.0"
